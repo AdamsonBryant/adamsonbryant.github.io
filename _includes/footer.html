@@ -1,12 +1,10 @@
 {% include base_path %}
 
 <div class="site-footer__inner">
-  <div>
-    <strong>{{ site.name }}</strong>
-    <span>Economics PhD Candidate · Brown University</span>
-  </div>
-  <div class="site-footer__links">
-    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-    <span>&copy; {{ site.time | date: '%Y' }}</span>
+  <a class="site-footer__email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  <div class="site-footer__meta">
+    <a href="https://github.com/{{ site.author.github }}" rel="noopener">GitHub</a>
+    <a href="{{ base_path }}/files/Adamson_Bryant_CV_September2025.pdf" target="_blank" rel="noopener">CV</a>
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.name }}</span>
   </div>
 </div>

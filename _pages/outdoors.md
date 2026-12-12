@@ -1,14 +1,16 @@
 ---
 layout: archive
-title: ""
+title: "Outdoors"
 permalink: /outdoors/
 author_profile: false
+hide_title: true # title stays for screen readers and the browser tab
 ---
 
 {% include base_path %}
 
 Here's a smattering of photos from some of my favorite days outside.
 
+<div class="photo-grid">
 <figure>
   <img src="../images/outdoors/optimized2/huayhuash6.jpeg" alt="Huayhuash" loading="eager" decoding="async">
   <figcaption>Zona Reservada Cordillera Huayhuash, May 2026</figcaption>
@@ -188,3 +190,4 @@ Here's a smattering of photos from some of my favorite days outside.
   <img src="../images/outdoors/optimized2/hiddenlakelookout.jpg" alt="Hidden Lake Lookout" loading="lazy" decoding="async">
   <figcaption>North Cascades National Park, August 2019</figcaption>
 </figure>
+</div>
