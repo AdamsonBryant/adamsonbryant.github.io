@@ -2,11 +2,11 @@
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="site-name" href="{{ base_path }}/">Home</a>
+    <a class="site-name" href="{{ base_path }}/">Adamson Bryant</a>
     <nav class="site-nav" aria-label="Primary navigation">
       <a href="{{ base_path }}/#research">Research</a>
       <a href="{{ base_path }}/files/Adamson_Bryant_CV_September2025.pdf" target="_blank" rel="noopener">CV</a>
-      <a href="{{ base_path }}/outdoors/">Outdoors</a>
+      <a href="{{ base_path }}/outdoors/"{% if page.url == "/outdoors/" %} aria-current="page"{% endif %}>Outdoors</a>
     </nav>
   </div>
 </header>
